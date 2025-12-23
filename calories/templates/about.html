@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}
+About Us
+{% endblock %}
+
+{% block content %}
+<section class="bg-white py-16">
+  <div class="container mx-auto px-6">
+
+    <!-- Page heading -->
+    <div class="max-w-3xl mx-auto text-center mb-12">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
+        About CalorieTrack
+      </h1>
+      <p class="text-lg text-gray-600">
+        A simple, honest way to stay on top of your daily nutrition.
+      </p>
+    </div>
+
+    <!-- Content -->
+    <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+      
+      <!-- Left: Story -->
+      <div>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">
+          Why we built this
+        </h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Tracking calories shouldn’t feel like homework. We built CalorieTrack
+          to make nutrition tracking fast, clear, and sustainable for everyday life.
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          No clutter. No guilt. Just data that helps you make better decisions
+          one meal at a time.
+        </p>
+      </div>
+
+      <!-- Right: Mission -->
+      <div>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">
+          Our mission
+        </h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Our mission is to help people understand what they eat and build
+          healthier habits without extreme diets or guesswork.
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          Whether you’re losing weight, maintaining, or just eating better,
+          CalorieTrack gives you the tools to stay consistent.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+{% endblock %}

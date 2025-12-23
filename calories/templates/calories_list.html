@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="min-h-screen bg-gray-100 p-6">
+    <h2 class="text-2xl font-bold mb-6 text-center">Food Calories</h2>
+
+    <div class="max-w-md mx-auto bg-white p-6 rounded-2xl shadow-lg space-y-4">
+        {% for item in calories %}
+            <div class="flex justify-between border-b pb-2">
+                <span class="font-medium">{{ item.food_name }}</span>
+                <span class="font-semibold">{{ item.calorie_count }} kcal</span>
+            </div>
+        {% empty %}
+            <p class="text-center text-gray-500">No food items found.</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}
